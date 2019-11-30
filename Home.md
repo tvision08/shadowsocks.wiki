@@ -1,5 +1,3 @@
-Install Shadowsocks Server on Windows
-clowwindy edited this page on 9 Aug 2015 · 11 revisions
 Notice: this page is for server side. If you are looking for clients, visit clients.
 
 Server deployment on Windows is discouraged, since the select API performs very poor. If you want to serve many users, you should always set up your server on Linux. Please visit README for more details.
